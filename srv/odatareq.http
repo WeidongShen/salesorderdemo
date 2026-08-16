@@ -1,0 +1,10 @@
+GET http://localhost:4004/odata/v4/salesordersrv/SalesOrderSet
+
+###
+POST http://localhost:4004/odata/v4/salesordersrv/SalesOrderSet
+Content-Type: application/json
+
+{
+    "customer" : "Weidong Shen",
+    "amount"   : 10
+}
